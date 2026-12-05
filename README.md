@@ -52,4 +52,4 @@ I enjoy building practical cybersecurity projects that demonstrate real-world sk
 
 ##  Contact
 - Email: neriedem3@gmail.com
-- Linkedln:
+- Linkedln:https://www.linkedin.com/in/edem-neri-983b9a384/
