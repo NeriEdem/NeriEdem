@@ -1,8 +1,8 @@
-# Hi,I'm Neri Edem
+# Hi, I'm Neri Edem
 
 ## ABOUT ME
-I am a CyberSecurity Student at NIIT Port Harcourt,passionate about offensive and defensive cybersecurity.
-I enjoy building practical cyversecurity projects that demonstrate real-world skills in:
+I am a Cybersecurity Graduate from NIIT Port Harcourt and an ISC2 Cerified in Cybersecurity (CC),passionate about offensive and defensive cybersecurity.
+I enjoy building practical cybersecurity projects that demonstrate real-world skills in:
 - Penetration Testing
 - Log Analysis
 - Malware Analysis
@@ -44,7 +44,7 @@ I enjoy building practical cyversecurity projects that demonstrate real-world sk
   - GitHub
  
   ## Certifications
-  - ISC2 CC (In Progress)
+  - ISC2 Certified in Cybersecurity (CC) December 2026
   - CompTIA Security+ (In Progress)
  
 ## Education
