@@ -13,10 +13,10 @@ I enjoy building practical cybersecurity projects that demonstrate real-world sk
 - Governance,Risk and Compliance
   
   ## PROJECTS
-  | Projects | Description | Repository |
+| Projects | Description | Repository |
 | :--- | :--- | :--- |
 | OSINT Investigation | Conducted an OSINT Investigation on a target organisation | [osint-project](https://github.com/NeriEdem/osint-project) |
-| Network Traffic Analysis | Analysed TCP handshakes and packet flows using Wireshark | [network-traffic-analysis-wireshark](https://github.com/NeriEdem/cybersecurity-portfolio/tree/main/network-traffic-analysis-wireshark) |
+| Network Traffic Analysis | Analysed TCP handshakes and packet flows using Wireshark | [network-traffic-analysis](https://github.com/NeriEdem/cybersecurity-portfolio/tree/main/network-traffic-analysis-wireshark) |
 | Log Analysis | Analysed IIS and Windows Event Logs to identify attacks | Coming Soon |
 | Malware Analysis | Completed a malware analysis project | [malware-analysis](https://github.com/NeriEdem/malware-analysis) |
 
